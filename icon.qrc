@@ -1,0 +1,25 @@
+<RCC>
+    <qresource prefix="/">
+        <file>iconhere/db1.png</file>
+        <file>iconhere/db2.png</file>
+        <file>iconhere/db3.png</file>
+        <file>iconhere/db4.png</file>
+        <file>iconhere/db5.png</file>
+        <file>iconhere/db6.png</file>
+        <file>iconhere/dg1.png</file>
+        <file>iconhere/dg2.png</file>
+        <file>iconhere/dg3.png</file>
+        <file>iconhere/dg4.png</file>
+        <file>iconhere/dg5.png</file>
+        <file>iconhere/dg6.png</file>
+        <file>iconhere/dx.png</file>
+        <file>iconhere/showinghere.png</file>
+        <file>iconhere/dbn.png</file>
+        <file>iconhere/merycrycry.png</file>
+        <file>iconhere/merynormal.png</file>
+        <file>iconhere/meryhapp.png</file>
+        <file>iconhere/meryangry.png</file>
+        <file>iconhere/merycurva.png</file>
+        <file>iconhere/merymaxscore.png</file>
+    </qresource>
+</RCC>
